@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "donut_local_sim",
+  "version": "${version}",
+  "name": "Donut Local Sim",
+  "description": "Local-only balance HUD and simulated pay messages. Does not change server data.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.donutlocalsim.DonutLocalSim"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
